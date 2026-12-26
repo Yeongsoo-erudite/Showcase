@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>만든 것들: Yeongsoo-erudite 쇼케이스</title>
+<meta name="description" content="Yeongsoo-erudite가 직접 만든 게임, 도구, 지도, 통계 해설을 한곳에서 바로 열어 보는 페이지">
+<meta property="og:title" content="만든 것들"><meta property="og:type" content="website">
+<meta property="og:description" content="직접 만든 게임, 도구, 지도, 통계 해설을 한곳에서 바로 열어 보세요.">
+<meta property="og:image" content="https://yeongsoo-erudite.github.io/Showcase/assets/shots/last-beacon.webp">
+<meta name="theme-color" content="#2b2560">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 4' shape-rendering='crispEdges'%3E%3Cpath fill='%232b2560' d='M0 0h4v4H0z'/%3E%3Cpath fill='%23ffd042' d='M1 1h1v1H1zM2 2h1v1H2z'/%3E%3Cpath fill='%23ff86ad' d='M2 1h1v1H2zM1 2h1v1H1z'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/pretendard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<!-- 작품 링크에 손을 올리면 그 페이지를 미리 받아 둔다 -->
+<script type="speculationrules">
+{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"selector_matches":"a[data-work]"}]},"eagerness":"moderate"}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#all">전체 목록으로 건너뛰기</a>
+
+<header class="bar">
+  <a class="who" href="https://github.com/Yeongsoo-erudite">Yeongsoo-erudite</a>
+  <button class="theme-btn" type="button" popovertarget="theme">화면 밝기</button>
+  <fieldset id="theme" popover>
+    <legend>화면 밝기</legend>
+    <label><input type="radio" name="theme" value="auto" checked>기기 설정대로</label>
+    <label><input type="radio" name="theme" value="light">밝게</label>
+    <label><input type="radio" name="theme" value="dark">어둡게</label>
+  </fieldset>
+</header>
+
+<main>
+  <section class="stage" aria-labelledby="h">
+    <div class="index">
+      <h1 id="h">직접 만든 게임과 도구, 여기서 바로 열어 보세요</h1>
+      <ul id="titles"></ul>
+    </div>
+    <div class="window">
+      <a id="open-shot" data-work tabindex="-1" aria-hidden="true"><img id="still" alt="" width="1280" height="800"><canvas id="glass" width="1280" height="800"></canvas></a>
+      <div class="caption"><p id="line" aria-live="polite"></p><a id="open" class="btn" data-work>열기</a></div>
+    </div>
+  </section>
+
+  <section class="all" id="all" aria-labelledby="all-h">
+    <div class="all-head">
+      <h2 id="all-h">전체 목록</h2>
+      <div class="filters" role="group" aria-label="종류로 고르기" id="filters"></div>
+    </div>
+    <ul class="grid" id="grid"></ul>
+    <noscript><p><a href="https://yeongsoo-erudite.github.io/LSF/">마지막 봉화</a>, <a href="https://yeongsoo-erudite.github.io/Nostock/">멸망 41일째</a>, <a href="https://yeongsoo-erudite.github.io/osongfood/tetris/">젤리 블록 쌓기</a>, <a href="https://yeongsoo-erudite.github.io/test1/">한글 파일 합치기</a>, <a href="https://yeongsoo-erudite.github.io/youth-labor-analysis/">청년 노동시장 이행 8년 분석</a>, <a href="https://yeongsoo-erudite.github.io/osongfood/">오송역 맛집 지도</a></p></noscript>
+  </section>
+
+  <section class="tech" aria-labelledby="tech-h">
+    <h2 id="tech-h">이 페이지에 쓴 웹 기술 10가지</h2>
+    <p class="tech-lead">오른쪽 표시는 지금 쓰는 브라우저에서 확인한 결과입니다. 지원하지 않는 기술은 빠지고 나머지는 그대로 보입니다.</p>
+    <ul id="tech"></ul>
+  </section>
+</main>
+
+<footer><p>모든 코드는 <a href="https://github.com/Yeongsoo-erudite">GitHub</a>에 공개되어 있습니다.</p></footer>
+
+<dialog id="detail" aria-labelledby="d-title">
+  <img id="d-shot" alt="" width="1280" height="800">
+  <div class="d-body">
+    <h2 id="d-title"></h2>
+    <p id="d-line"></p>
+    <ul id="d-more"></ul>
+    <dl><div><dt>종류</dt><dd id="d-type"></dd></div><div><dt>사용한 것</dt><dd id="d-made"></dd></div><div><dt>마지막 수정</dt><dd id="d-date"></dd></div></dl>
+    <div class="d-act"><a class="btn" id="d-open" data-work>열기</a><a id="d-code">코드 보기</a><button type="button" id="d-close">닫기</button></div>
+  </div>
+</dialog>
+<script src="works.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
