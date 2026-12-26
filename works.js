@@ -36,6 +36,14 @@ const WORKS = [
     made: 'HTML, JavaScript, rhwp',
   },
   {
+    repo: 'Toefl-Speaking-Tester', url: SITE + 'Toefl-Speaking-Tester/', kind: 'tool', type: '학습 도구',
+    title: '토플 스피킹 통근 노선', short: '토플 스피킹 노선', shot: 'toefl-speaking', updated: '2026-12-26',
+    field: '#1450c8', ink: '#ffffff',
+    line: '통근 시간만큼 코스를 짜서 듣고 따라 말하는 토플 스피킹 연습.',
+    more: ['따라 말하기 70문장과 인터뷰 40문항을 2026년 개편 형식에 맞춰 새로 만들었습니다. ETS 기출이 아니며 ETS와 관련이 없습니다.', '모범 답변은 모두 45초 안에 끝나고, 문장별로 따라 할 수 있습니다.', '코스를 MP3로 저장할 수 있습니다. 음성은 합성 음성입니다.'],
+    made: 'HTML, JavaScript, Kokoro 음성 합성',
+  },
+  {
     repo: 'youth-labor-analysis', url: SITE + 'youth-labor-analysis/', kind: 'info', type: '통계 해설',
     title: '청년 노동시장 이행 8년 분석', short: '청년 노동시장 8년', shot: 'youth', updated: '2026-12-23',
     field: '#00493f', ink: '#e8f7c4',
