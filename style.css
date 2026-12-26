@@ -49,7 +49,7 @@ button,label{cursor:pointer}
 
 .stage{min-height:calc(100svh - 60px);background:var(--field);color:var(--ink);padding:clamp(16px,3svh,40px) var(--pad) clamp(32px,6svh,64px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,72px);align-items:center}
 .stage h1{font-size:18px;font-weight:500;line-height:1.5;margin-bottom:clamp(16px,4svh,40px)}
-#titles a{display:block;width:fit-content;font:400 min(12.6cqi,8.8svh,84px)/1.42 var(--display);text-decoration:none;opacity:.58;transition:opacity .2s}
+#titles a{display:block;width:fit-content;font:400 min(12.6cqi,84px,max(30px,(100svh - 250px)/var(--n,6)/1.42))/1.42 var(--display);text-decoration:none;opacity:.58;transition:opacity .2s}
 #titles a[aria-current]{opacity:1}
 .window>a{display:block;position:relative;aspect-ratio:16/10;overflow:hidden}
 #still,#glass{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}

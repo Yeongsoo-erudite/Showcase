@@ -19,6 +19,7 @@ const links = WORKS.map((w, i) => {
   $('titles').append(el('li', {}, a));
   return a;
 });
+root.style.setProperty('--n', WORKS.length); // 작품이 늘면 제목이 한 화면에 들어오게 작아진다
 let current = -1;
 function show(i) {
   if (i === current) return;
