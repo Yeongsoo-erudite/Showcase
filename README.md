@@ -16,6 +16,7 @@
 ## 작품 더하기
 
 - `works.js`에 한 덩어리를 더하고, 1280×800 그림을 `assets/shots`에 넣습니다.
+- 웹에 나가는 것은 `gh-pages` 브랜치입니다. `main`을 고친 뒤 `git push origin main main:gh-pages`로 함께 올립니다.
 - 목록에 없는 저장소도 GitHub Pages를 켜면 전체 목록 끝에 자동으로 나타납니다.
 - 수정일은 GitHub에서 자동으로 받아 옵니다.
 
